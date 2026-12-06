@@ -11,7 +11,7 @@ source:
   sha256: 08b4a9ccba92e82e50b9efaf4f1c832d071b708e073308d6d72472e879366d80
 
 build:
-  number: 0
+  number: 1
   # intentionally only windows (main target) & linux (debuggability)
   skip: true  # [osx]
 
